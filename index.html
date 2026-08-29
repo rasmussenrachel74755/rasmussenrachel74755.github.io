@@ -1,0 +1,2276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 爬虫索引与统计 -->
+    <meta name="robots" content="index,follow">
+    <meta name="bingbot" content="index,follow">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+    <title>亲嘴扔衣服视频大全_漫画大全_高清在线观看 - 亲嘴扔衣服视频大全官方</title>
+    <meta name="description" content="亲嘴扔衣服视频大全是国内领先的漫画阅读平台，提供海量高清漫画在线观看。涵盖恋爱、热血、悬疑、玄幻等多种品类，每日更新热门连载，支持手机、平板多端同步阅读。清爽界面搭配智能推荐，为你打造沉浸式二次元阅读体验，快来亲嘴扔衣服视频大全开启你的漫画之旅吧！">
+    <meta name="keywords" content="亲嘴扔衣服视频大全,高清漫画,漫画大全,在线漫画,热门漫画,漫画阅读,二次元,漫画推荐">
+    <style>
+        /* ==================== 全局变量与基础 ==================== */
+        :root {
+            --primary: #8B5CF6;
+            --primary-light: #A78BFA;
+            --primary-dark: #6D28D9;
+            --accent: #EC4899;
+            --warm: #F59E0B;
+            --bg: #FAF5FF;
+            --text-main: #1E1B4B;
+            --text-sub: #6B7280;
+            --card-bg: rgba(255, 255, 255, 0.82);
+            --card-bg-dark: rgba(30, 27, 75, 0.85);
+            --radius-lg: 24px;
+            --radius-pill: 70px;
+            --shadow: 0 8px 32px rgba(139, 92, 246, 0.12);
+            --font-size: 17px;
+            --line-height: 1.9;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+            font-size: var(--font-size);
+            line-height: var(--line-height);
+            color: var(--text-main);
+            background: linear-gradient(145deg, #FDF4FF 0%, #F3E8FF 35%, #EDE9FE 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        /* ==================== 全局动效 ==================== */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(24px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .section {
+            animation: fadeInUp 0.7s ease both;
+        }
+        @keyframes slowSpin {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+        @keyframes pulseGlow {
+            0%,
+            100% {
+                opacity: 0.5;
+                transform: scale(1);
+            }
+            50% {
+                opacity: 0.8;
+                transform: scale(1.05);
+            }
+        }
+        /* ==================== 固定导航栏 ==================== */
+        .site-nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 68px;
+            z-index: 999;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border-bottom: 1px solid rgba(139, 92, 246, 0.10);
+            transition: box-shadow 0.3s;
+        }
+        .site-nav .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 100%;
+        }
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+        .nav-logo .logo-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            flex-shrink: 0;
+        }
+        .nav-logo .logo-icon svg {
+            width: 26px;
+            height: 26px;
+            stroke: #fff;
+            fill: none;
+            stroke-width: 2.2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+        .nav-logo .logo-text {
+            font-size: 20px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            color: var(--text-main);
+        }
+        .nav-menu {
+            display: flex;
+            gap: 28px;
+            list-style: none;
+        }
+        .nav-menu a {
+            text-decoration: none;
+            color: var(--text-sub);
+            font-size: 15px;
+            font-weight: 500;
+            transition: color 0.25s;
+        }
+        .nav-menu a:hover {
+            color: var(--primary);
+        }
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+            }
+        }
+        /* ==================== 首屏 Banner ==================== */
+        .hero {
+            min-height: 600px;
+            height: 65vh;
+            display: flex;
+            align-items: center;
+            padding: 100px 20px 40px;
+            background: radial-gradient(circle at 20% 30%, rgba(139, 92, 246, 0.18) 0%, transparent 50%),
+                radial-gradient(circle at 80% 70%, rgba(236, 72, 153, 0.20) 0%, transparent 40%),
+                linear-gradient(135deg, #FDF4FF 0%, #F5F3FF 50%, #EDE9FE 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: "";
+            position: absolute;
+            top: -60px;
+            right: -60px;
+            width: 260px;
+            height: 260px;
+            background: radial-gradient(circle, rgba(245, 158, 11, 0.25) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: pulseGlow 6s infinite ease-in-out;
+        }
+        .hero::after {
+            content: "";
+            position: absolute;
+            bottom: 20px;
+            left: 30%;
+            width: 180px;
+            height: 180px;
+            background: radial-gradient(circle, rgba(139, 92, 246, 0.18) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: pulseGlow 8s infinite ease-in-out 2s;
+        }
+        .hero-wrap {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 60px;
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+            flex-wrap: wrap;
+            position: relative;
+            z-index: 2;
+        }
+        .hero-left {
+            flex: 1 1 460px;
+            min-width: 320px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .hero-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(255, 255, 255, 0.92);
+            border-radius: 999px;
+            padding: 6px 18px;
+            width: fit-content;
+            font-size: 14px;
+            color: var(--text-main);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+        }
+        .hero-tag .arrow {
+            color: var(--primary);
+            font-size: 16px;
+        }
+        .hero-title {
+            font-size: clamp(32px, 5vw, 48px);
+            font-weight: 900;
+            line-height: 1.25;
+            color: var(--text-main);
+        }
+        .hero-desc {
+            color: var(--text-sub);
+            font-size: 16px;
+            line-height: 1.8;
+            max-width: 480px;
+        }
+        .hero-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 4px;
+        }
+        .hero-tags span {
+            background: rgba(255, 255, 255, 0.55);
+            border-radius: 999px;
+            padding: 4px 16px;
+            font-size: 13px;
+            color: var(--text-main);
+            backdrop-filter: blur(6px);
+        }
+        .hero-btns {
+            display: flex;
+            gap: 14px;
+            margin-top: 8px;
+            flex-wrap: wrap;
+        }
+        .btn-primary {
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            border-radius: 999px;
+            padding: 12px 30px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.25s;
+            text-decoration: none;
+        }
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(109, 40, 217, 0.3);
+        }
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.7);
+            color: var(--text-main);
+            border: 1px solid rgba(139, 92, 246, 0.2);
+            border-radius: 999px;
+            padding: 12px 30px;
+            font-size: 15px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.25s;
+            text-decoration: none;
+        }
+        .btn-secondary:hover {
+            background: #fff;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+        }
+        /* 显示器窗口 */
+        .hero-right {
+            flex: 1 1 420px;
+            min-width: 320px;
+        }
+        .mock-window {
+            background: #fff;
+            border-radius: 20px;
+            border: 1px solid rgba(0, 0, 0, 0.08);
+            box-shadow: 0 24px 60px rgba(30, 27, 75, 0.14);
+            padding: 0;
+            overflow: hidden;
+            max-width: 480px;
+            margin: 0 auto;
+        }
+        .mock-window .window-top {
+            background: #F8FAFC;
+            padding: 12px 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            border-bottom: 1px solid #E2E8F0;
+        }
+        .mock-window .window-top .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+        .mock-window .window-top .dot-red {
+            background: #EF4444;
+        }
+        .mock-window .window-top .dot-yellow {
+            background: #F59E0B;
+        }
+        .mock-window .window-top .dot-green {
+            background: #10B981;
+        }
+        .mock-window .window-top .url-bar {
+            flex: 1;
+            background: #E2E8F0;
+            border-radius: 6px;
+            height: 22px;
+            margin-left: 8px;
+        }
+        .mock-window .window-body {
+            display: flex;
+            gap: 0;
+            height: 220px;
+        }
+        .mock-window .win-left {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 30%;
+            padding: 16px;
+            border-right: 1px solid #F1F5F9;
+            background: #FAFBFC;
+        }
+        .mock-window .win-left .app-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 22px;
+            font-weight: 800;
+        }
+        .mock-window .win-left .app-name {
+            font-size: 13px;
+            font-weight: 700;
+            text-align: center;
+        }
+        .mock-window .win-center {
+            width: 40%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+            background: #fff;
+        }
+        .mock-window .win-right {
+            width: 30%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 6px;
+            padding: 12px;
+            background: #FAFBFC;
+            border-left: 1px solid #F1F5F9;
+            font-size: 12px;
+            color: var(--text-sub);
+        }
+        .mock-window .win-right span {
+            padding: 4px 8px;
+            background: #F1F5F9;
+            border-radius: 6px;
+            font-weight: 500;
+        }
+        /* ==================== 通用模块标题 ==================== */
+        .section-header {
+            text-align: center;
+            margin-bottom: 48px;
+            padding-top: 20px;
+        }
+        .section-header h2 {
+            font-size: clamp(26px, 3.5vw, 34px);
+            font-weight: 900;
+            color: var(--text-main);
+            margin-bottom: 8px;
+        }
+        .section-header h2 .highlight {
+            color: var(--primary);
+            position: relative;
+        }
+        .section-header .sub-title {
+            color: var(--text-sub);
+            font-size: 16px;
+            line-height: 1.8;
+        }
+        .section-header .divider {
+            width: 48px;
+            height: 4px;
+            background: var(--primary);
+            border-radius: 999px;
+            margin: 16px auto 0;
+        }
+        /* ==================== 核心优势 ==================== */
+        .section-advantage {
+            padding: 80px 20px;
+            position: relative;
+            background: linear-gradient(180deg, #F5F3FF 0%, #EDE9FE 100%);
+        }
+        .advantage-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .adv-card {
+            background: var(--card-bg-dark);
+            border-radius: var(--radius-pill);
+            padding: 40px 32px 36px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+            color: #fff;
+            min-height: 260px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+        }
+        .adv-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+            border-color: rgba(139, 92, 246, 0.5);
+        }
+        .adv-card .adv-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 16px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 8px;
+        }
+        .adv-card .adv-icon svg {
+            width: 28px;
+            height: 28px;
+            stroke: #fff;
+            fill: none;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+        .adv-card .adv-title {
+            font-size: 18px;
+            font-weight: 700;
+        }
+        .adv-card .adv-desc {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.75);
+            line-height: 1.7;
+            max-width: 220px;
+        }
+        @media (max-width: 900px) {
+            .advantage-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 600px) {
+            .advantage-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        /* ==================== 精选视频 ==================== */
+        .section-video {
+            padding: 80px 20px;
+            background: #fff;
+        }
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            max-width: 1200px;
+            min-height: 200px;
+            margin: 0 auto;
+        }
+        .video-card {
+            background: var(--card-bg);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+            transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+        }
+        .video-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 28px rgba(139, 92, 246, 0.14);
+            border-color: rgba(139, 92, 246, 0.25);
+        }
+        .video-thumbnail {
+            height: 160px;
+            position: relative;
+            background: linear-gradient(135deg, #C4B5FD, #F0ABFC);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .video-thumbnail .tag-position {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            background: rgba(0, 0, 0, 0.45);
+            color: #fff;
+            font-size: 12px;
+            padding: 3px 10px;
+            border-radius: 999px;
+            backdrop-filter: blur(4px);
+        }
+        .video-thumbnail .play-btn {
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        .video-thumbnail .play-btn:hover {
+            transform: scale(1.08);
+        }
+        .video-thumbnail .play-btn svg {
+            width: 22px;
+            height: 22px;
+            fill: var(--primary);
+            margin-left: 3px;
+        }
+        .video-thumbnail .video-duration {
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            background: rgba(0, 0, 0, 0.6);
+            color: #fff;
+            font-size: 12px;
+            padding: 2px 10px;
+            border-radius: 999px;
+        }
+        .video-info {
+            padding: 16px 16px 14px;
+        }
+        .video-title {
+            font-size: 16px;
+            font-weight: 700;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            margin-bottom: 4px;
+        }
+        .video-desc {
+            font-size: 13px;
+            color: var(--text-sub);
+            line-height: 1.7;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 8px;
+        }
+        .video-meta {
+            display: flex;
+            gap: 14px;
+            font-size: 12px;
+            color: var(--text-sub);
+            margin-bottom: 8px;
+        }
+        .video-meta span {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .video-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        .video-tags .tag-video {
+            background: var(--primary);
+            color: #fff;
+            border-radius: 999px;
+            padding: 2px 10px;
+            font-size: 12px;
+        }
+        .video-tags .tag {
+            background: #F3F4F6;
+            color: var(--text-sub);
+            border-radius: 999px;
+            padding: 2px 10px;
+            font-size: 12px;
+        }
+        @media (max-width: 900px) {
+            .video-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 600px) {
+            .video-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        /* ==================== 相关资讯 ==================== */
+        .section-news {
+            padding: 80px 20px;
+            background: #F9FAFB;
+        }
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-auto-rows: 1fr;
+            gap: 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .news-card {
+            background: var(--card-bg);
+            border-radius: var(--radius-lg);
+            padding: 20px;
+            border: 1px solid rgba(0, 0, 0, 0.04);
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.03);
+            transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+            min-height: 260px;
+            display: flex;
+            flex-direction: column;
+        }
+        .news-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.06);
+            border-color: rgba(139, 92, 246, 0.2);
+        }
+        .news-date {
+            font-size: 13px;
+            color: var(--primary);
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        .news-title {
+            font-size: 17px;
+            font-weight: 700;
+            line-height: 1.5;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 8px;
+            min-height: 51px;
+            color: var(--text-main);
+        }
+        .news-desc {
+            font-size: 14px;
+            color: var(--text-sub);
+            line-height: 1.7;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 12px;
+            flex: 1;
+        }
+        .news-link {
+            margin-top: auto;
+            font-size: 14px;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+            display: inline-block;
+            transition: color 0.2s;
+        }
+        .news-link:hover {
+            color: var(--primary-dark);
+        }
+        @media (max-width: 900px) {
+            .news-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 600px) {
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        /* ==================== 常见问题 FAQ ==================== */
+        .section-faq {
+            padding: 80px 20px;
+            background: linear-gradient(180deg, #F5F3FF 0%, #EDE9FE 100%);
+        }
+        .faq-list {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .faq-item {
+            background: var(--card-bg);
+            border-radius: var(--radius-lg);
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.03);
+            border: 1px solid rgba(0, 0, 0, 0.04);
+            overflow: hidden;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .faq-item:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+        }
+        .faq-question {
+            padding: 16px 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--primary);
+            user-select: none;
+            transition: background 0.2s;
+            border: none;
+            background: transparent;
+            width: 100%;
+            text-align: left;
+        }
+        .faq-question .faq-icon {
+            width: 28px;
+            height: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            background: rgba(139, 92, 246, 0.10);
+            font-size: 14px;
+            flex-shrink: 0;
+        }
+        .faq-question .chevron {
+            margin-left: auto;
+            font-size: 14px;
+            color: var(--text-sub);
+            transition: transform 0.3s;
+        }
+        .faq-item.active .chevron {
+            transform: rotate(180deg);
+        }
+        .faq-answer {
+            padding: 0 20px 8px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.35s ease, padding 0.35s ease;
+        }
+        .faq-item.active .faq-answer {
+            max-height: 600px;
+            padding-bottom: 20px;
+        }
+        .faq-answer ul {
+            padding-left: 18px;
+            margin: 8px 0;
+        }
+        .faq-answer li {
+            font-size: 14px;
+            line-height: 1.8;
+            color: var(--text-sub);
+            margin-bottom: 6px;
+        }
+        /* ==================== 评论留言 ==================== */
+        .section-comment {
+            padding: 80px 20px;
+            background: #F9FAFB;
+        }
+        .comment-wrap {
+            display: flex;
+            gap: 32px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .comment-form-wrap {
+            flex: 0 0 360px;
+            background: var(--card-bg);
+            border-radius: var(--radius-lg);
+            padding: 20px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.03);
+            border: 1px solid rgba(0, 0, 0, 0.04);
+            height: fit-content;
+        }
+        .comment-form-wrap input,
+        .comment-form-wrap textarea {
+            width: 100%;
+            border-radius: 14px;
+            border: 1px solid #E5E7EB;
+            padding: 12px 14px;
+            font-size: 14px;
+            margin-bottom: 12px;
+            outline: none;
+            transition: border-color 0.2s;
+            font-family: inherit;
+        }
+        .comment-form-wrap input:focus,
+        .comment-form-wrap textarea:focus {
+            border-color: var(--primary);
+        }
+        .comment-form-wrap textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+        .btn-comment {
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            border-radius: 999px;
+            padding: 10px 24px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: all 0.25s;
+        }
+        .btn-comment:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+        .comment-list-wrap {
+            flex: 1;
+            background: var(--card-bg);
+            border-radius: var(--radius-lg);
+            padding: 20px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.03);
+            border: 1px solid rgba(0, 0, 0, 0.04);
+            max-height: 600px;
+            overflow-y: auto;
+        }
+        .comment-list-wrap::-webkit-scrollbar {
+            width: 6px;
+        }
+        .comment-list-wrap::-webkit-scrollbar-thumb {
+            background: #DDD;
+            border-radius: 999px;
+        }
+        .comment-item {
+            padding: 12px 0;
+            border-bottom: 1px solid #F3F4F6;
+            font-size: 14px;
+        }
+        .comment-item:last-child {
+            border-bottom: none;
+        }
+        .comment-header {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 4px;
+        }
+        .comment-avatar {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 700;
+            color: #fff;
+            flex-shrink: 0;
+        }
+        .comment-nickname {
+            font-weight: 600;
+            color: var(--text-main);
+            flex: 1;
+        }
+        .comment-date {
+            font-size: 12px;
+            color: var(--text-sub);
+        }
+        .comment-tag-wrap {
+            margin: 4px 0;
+        }
+        .comment-tag {
+            display: inline-block;
+            background: rgba(139, 92, 246, 0.08);
+            color: var(--primary);
+            font-size: 12px;
+            border-radius: 999px;
+            padding: 1px 10px;
+            margin-right: 6px;
+        }
+        .comment-content {
+            color: var(--text-sub);
+            line-height: 1.7;
+            margin: 4px 0 6px;
+        }
+        .comment-footer {
+            display: flex;
+            gap: 16px;
+            font-size: 12px;
+            color: var(--text-sub);
+        }
+        .comment-footer .reply-btn {
+            background: none;
+            border: none;
+            color: var(--text-sub);
+            cursor: pointer;
+            font-size: 12px;
+        }
+        .comment-footer .likes {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .comment-more {
+            text-align: center;
+            padding: 16px 0 4px;
+            font-size: 13px;
+            color: var(--text-sub);
+        }
+        .comment-more .down-arrow {
+            margin-left: 4px;
+            animation: bounceDown 1.5s infinite;
+        }
+        @keyframes bounceDown {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(4px);
+            }
+        }
+        @media (max-width: 900px) {
+            .comment-wrap {
+                flex-direction: column;
+            }
+            .comment-form-wrap {
+                flex: none;
+                width: 100%;
+            }
+        }
+        /* ==================== 页脚 ==================== */
+        .site-footer {
+            background: #1E1B4B;
+            color: rgba(255, 255, 255, 0.7);
+            text-align: center;
+            padding: 32px 20px;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+        .site-footer a {
+            color: rgba(255, 255, 255, 0.9);
+            text-decoration: none;
+        }
+        /* ==================== 滚动进度条 ==================== */
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            z-index: 1001;
+            transition: width 0.1s;
+            width: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- 滚动进度条 -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <!-- ==================== 固定导航栏 ==================== -->
+    <nav class="site-nav" id="siteNav">
+        <div class="container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 20L8 4H16L20 20" />
+                        <path d="M6.5 13H17.5" />
+                        <circle cx="12" cy="13" r="1.5" fill="currentColor" stroke="none" />
+                    </svg>
+                </span>
+                <span class="logo-text">亲嘴扔衣服视频大全</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#section-advantage">核心优势</a></li>
+                <li><a href="#section-video">精选视频</a></li>
+                <li><a href="#section-news">相关资讯</a></li>
+                <li><a href="#section-faq">常见问题</a></li>
+                <li><a href="#section-comment">评论</a></li>
+            </ul>
+        </div>
+    </nav>
+    <!-- ==================== 首屏 Banner ==================== -->
+    <header class="hero">
+        <div class="hero-wrap">
+            <div class="hero-left">
+                <span class="hero-tag"><span class="arrow">→</span> 热门漫画每日更新</span>
+                <h1 class="hero-title">畅享高清漫画<br>尽在亲嘴扔衣服视频大全</h1>
+                <p class="hero-desc">海量正版漫画资源随心看，恋爱、热血、悬疑、玄幻一站全收。高清画质、流畅阅读，随时随地开启你的二次元之旅。</p>
+                <div class="hero-tags">
+                    <span># 每日连载</span>
+                    <span># 高清原画</span>
+                    <span># 多端同步</span>
+                    <span># 智能推荐</span>
+                </div>
+                <div class="hero-btns">
+                    <a href="#section-video" class="btn-primary">立即观看</a>
+                    <a href="#section-advantage" class="btn-secondary">了解更多</a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="mock-window">
+                    <div class="window-top">
+                        <span class="dot dot-red"></span>
+                        <span class="dot dot-yellow"></span>
+                        <span class="dot dot-green"></span>
+                        <span class="url-bar"></span>
+                    </div>
+                    <div class="window-body">
+                        <div class="win-left">
+                            <div class="app-icon">漫</div>
+                            <span class="app-name">亲嘴扔衣服视频大全</span>
+                        </div>
+                        <div class="win-center">
+                            <svg width="110" height="110" viewBox="0 0 110 110" style="transform: rotate(-90deg);">
+                                <circle cx="55" cy="55" r="46" fill="none" stroke="#EEF2FF" stroke-width="10" />
+                                <circle cx="55" cy="55" r="46" fill="none" stroke="#8B5CF6" stroke-width="10" stroke-linecap="round"
+                                stroke-dasharray="289" stroke-dashoffset="86" />
+                            </svg>
+                        </div>
+                        <div class="win-right">
+                            <span>今日更新 120+</span>
+                            <span>存书量 30万+</span>
+                            <span>用户量 800万+</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- ==================== 核心优势 ==================== -->
+    <section class="section-advantage" id="section-advantage">
+        <div class="section-header">
+            <h2>为什么选择 <span class="highlight">亲嘴扔衣服视频大全</span></h2>
+            <p class="sub-title">六大王牌优势，打造极致丝滑的漫画阅读体验</p>
+        </div>
+        <div class="advantage-grid">
+            <div class="adv-card">
+                <div class="adv-icon"><svg viewBox="0 0 24 24"><path d="M20 12L4 4v16l16-8z" /></svg></div>
+                <div class="adv-title">海量漫画资源</div>
+                <div class="adv-desc">收录30万+正版漫画作品，覆盖日漫、国漫、美漫等多种类型。</div>
+            </div>
+            <div class="adv-card">
+                <div class="adv-icon"><svg viewBox="0 0 24 24"><path d="M20 12L4 4v16l16-8z" /></svg></div>
+                <div class="adv-title">高清画质</div>
+                <div class="adv-desc">支持1080P超清原画阅读，细节细腻，分镜质感拉满。</div>
+            </div>
+            <div class="adv-card">
+                <div class="adv-icon"><svg viewBox="0 0 24 24"><path d="M20 12L4 4v16l16-8z" /></svg></div>
+                <div class="adv-title">每日更新</div>
+                <div class="adv-desc">热门连载同步更新，追更不等待，稳坐第一排。</div>
+            </div>
+            <div class="adv-card">
+                <div class="adv-icon"><svg viewBox="0 0 24 24"><path d="M20 12L4 4v16l16-8z" /></svg></div>
+                <div class="adv-title">多端同步</div>
+                <div class="adv-desc">手机、平板、PC全部打通，阅读进度云同步无缝衔接。</div>
+            </div>
+            <div class="adv-card">
+                <div class="adv-icon"><svg viewBox="0 0 24 24"><path d="M20 12L4 4v16l16-8z" /></svg></div>
+                <div class="adv-title">智能推荐</div>
+                <div class="adv-desc">AI算法精准捕捉你的口味，为你个性化推荐好漫。</div>
+            </div>
+            <div class="adv-card">
+                <div class="adv-icon"><svg viewBox="0 0 24 24"><path d="M20 12L4 4v16l16-8z" /></svg></div>
+                <div class="adv-title">极速加载</div>
+                <div class="adv-desc">CDN加速秒开漫画页，告别卡顿等待，畅快阅读。</div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 精选视频 ==================== -->
+    <section class="section-video" id="section-video">
+        <div class="section-header">
+            <h2>精选 <span class="highlight">热门漫画视频</span> 抢先看</h2>
+            <p class="sub-title">编辑严选优质漫评、预告与解说视频</p>
+        </div>
+        <div class="video-grid">
+            <div class="video-card">
+                <div class="video-thumbnail" style="background: linear-gradient(135deg, #FDE68A, #F59E0B);">
+                    <span class="tag-position"><span>🔥</span> 热门</span>
+                    <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg></div>
+                    <span class="video-duration">12:36</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">《海贼王》1108话深度解析：路飞五档觉醒</h3>
+                    <p class="video-desc">五档尼卡形态的觉醒究竟有多强？一口气看懂路飞实力的翻天巨变。</p>
+                    <div class="video-meta">
+                        <span>▶ 32万</span>
+                        <span>👍 2.1万</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag-video">推荐</span>
+                        <span class="tag">海贼王</span>
+                    </div>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-thumbnail" style="background: linear-gradient(135deg, #FDA4AF, #E11D48);">
+                    <span class="tag-position"><span>⚡</span> 高能</span>
+                    <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg></div>
+                    <span class="video-duration">08:42</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">《鬼灭之刃》柱训练篇名场面盘点</h3>
+                    <p class="video-desc">九柱集结高光时刻回顾，水之呼吸与炎之呼吸视觉盛宴。</p>
+                    <div class="video-meta">
+                        <span>▶ 18万</span>
+                        <span>👍 9860</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag-video">推荐</span>
+                        <span class="tag">鬼灭之刃</span>
+                    </div>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-thumbnail" style="background: linear-gradient(135deg, #A5B4FC, #4338CA);">
+                    <span class="tag-position"><span>⭐</span> 新番</span>
+                    <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg></div>
+                    <span class="video-duration">15:08</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">《咒术回战》第二季五条悟回忆篇解读</h3>
+                    <p class="video-desc">五条悟的过去全面揭开：六眼之力如何炼成？核心故事线深度梳理。</p>
+                    <div class="video-meta">
+                        <span>▶ 27万</span>
+                        <span>👍 1.7万</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag-video">推荐</span>
+                        <span class="tag">咒术回战</span>
+                    </div>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-thumbnail" style="background: linear-gradient(135deg, #86EFAC, #16A34A);">
+                    <span class="tag-position"><span>🎬</span> 剧场版</span>
+                    <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg></div>
+                    <span class="video-duration">22:15</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">《龙珠超》Super Hero剧场版全解析</h3>
+                    <p class="video-desc">悟饭重返巅峰的感人瞬间，比克大神篇的完整剧情向解读。</p>
+                    <div class="video-meta">
+                        <span>▶ 14万</span>
+                        <span>👍 8720</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag-video">推荐</span>
+                        <span class="tag">龙珠超</span>
+                    </div>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-thumbnail" style="background: linear-gradient(135deg, #FDBA74, #EA580C);">
+                    <span class="tag-position"><span>🔔</span> 独家</span>
+                    <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg></div>
+                    <span class="video-duration">10:20</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">《进击的巨人》最终季艾伦抉择深度解析</h3>
+                    <p class="video-desc">地鸣发动背后的真实动机，探讨自由与绝望的哲学隐喻。</p>
+                    <div class="video-meta">
+                        <span>▶ 35万</span>
+                        <span>👍 2.8万</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag-video">推荐</span>
+                        <span class="tag">进击的巨人</span>
+                    </div>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-thumbnail" style="background: linear-gradient(135deg, #F0ABFC, #A21CAF);">
+                    <span class="tag-position"><span>🚀</span> 国漫</span>
+                    <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg></div>
+                    <span class="video-duration">09:55</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">《一人之下》第五季异人大会精华剪辑</h3>
+                    <p class="video-desc">异人高手云集名场面合集，国产动画打戏天花板再次刷新。</p>
+                    <div class="video-meta">
+                        <span>▶ 11万</span>
+                        <span>👍 6540</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag-video">推荐</span>
+                        <span class="tag">一人之下</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 相关资讯 ==================== -->
+    <section class="section-news" id="section-news">
+        <div class="section-header">
+            <h2>相关资讯</h2>
+            <p class="sub-title">掌握漫画圈新鲜动态，热点一网打尽</p>
+            <div class="divider"></div>
+        </div>
+        <div class="news-grid">
+            <div class="news-card">
+                <span class="news-date">2026-05-12</span>
+                <h3 class="news-title">2026年春季新番动漫前瞻：值得期待的十大新作</h3>
+                <p class="news-desc">新一季动画陆续定档，各大制作组蓄势待发，本文为你盘点十部最有爆款的潜力新番。</p>
+                <a href="#" class="news-link">查看详情 →</a>
+            </div>
+            <div class="news-card">
+                <span class="news-date">2026-05-08</span>
+                <h3 class="news-title">《海贼王》漫画宣布即将进入最终章</h3>
+                <p class="news-desc">连载超过二十年的史诗冒险终于迎来终幕前奏，尾田荣一郎表示正在构思盛大结局。</p>
+                <a href="#" class="news-link">查看详情 →</a>
+            </div>
+            <div class="news-card">
+                <span class="news-date">2026-04-28</span>
+                <h3 class="news-title">国产漫画《镖人》动画化确认，制作阵容曝光</h3>
+                <p class="news-desc">硬派国风武侠漫画《镖人》正式公布动画企划，重金打造大漠武侠世界。</p>
+                <a href="#" class="news-link">查看详情 →</a>
+            </div>
+            <div class="news-card">
+                <span class="news-date">2026-04-20</span>
+                <h3 class="news-title">《名侦探柯南》剧场版票房突破百亿日元</h3>
+                <p class="news-desc">系列最新剧场版上映仅一个月便刷新纪录，成为20年来票房最高柯南电影。</p>
+                <a href="#" class="news-link">查看详情 →</a>
+            </div>
+            <div class="news-card">
+                <span class="news-date">2026-04-15</span>
+                <h3 class="news-title">中国漫画出海成绩亮眼，多部作品日韩霸榜</h3>
+                <p class="news-desc">国漫出海再创佳绩，在日韩漫画平台的点击量连续三个月稳居榜首。</p>
+                <a href="#" class="news-link">查看详情 →</a>
+            </div>
+            <div class="news-card">
+                <span class="news-date">2026-04-06</span>
+                <h3 class="news-title">二次元文化迎来新一轮爆发：衍生品市场规模再创新高</h3>
+                <p class="news-desc">从手办到联名食品，二次元衍生产业正加速破圈，成为文化消费新增长极。</p>
+                <a href="#" class="news-link">查看详情 →</a>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 常见问题 FAQ ==================== -->
+    <section class="section-faq" id="section-faq">
+        <div class="section-header">
+            <h2>常见问题</h2>
+            <p class="sub-title">你最关心的漫画知识，在线带答案</p>
+        </div>
+        <div class="faq-list">
+            <div class="faq-item active">
+                <button class="faq-question">
+                    <span class="faq-icon">🎬</span>
+                    1. 《大闹天宫》动画中孙悟空的设定有何特殊之处？
+                    <span class="chevron">▼</span>
+                </button>
+                <div class="faq-answer">
+                    <ul>
+                        <li>1961年上海美术电影制片厂出品，是中国动画史上里程碑式作品。</li>
+                        <li>孙悟空形象由张光宇设计，融合京剧脸谱与简练线条美学。</li>
+                        <li>片中金箍棒变化无穷，呼应了中国传统法器文化的想象力。</li>
+                        <li>孙悟空从初生牛犊到不畏天庭，角色弧光展现反抗权威的精神。</li>
+                        <li>该片在国际上斩获多项大奖，成为世界动画史经典。</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span class="faq-icon">⚓</span>
+                    2. 《海贼王》路飞的橡胶果实觉醒有什么隐藏设定？
+                    <span class="chevron">▼</span>
+                </button>
+                <div class="faq-answer">
+                    <ul>
+                        <li>恶魔果实觉醒后能力者能影响周围事物，路飞五档将身体变为\"尼卡\"形态。</li>
+                        <li>尼卡形态被称为\"太阳神\"，是传说中的解放战士，颠覆了橡胶果实的旧认知。</li>
+                        <li>觉醒后路飞的心跳声变成类似打击乐的\"解放之鼓\"。</li>
+                        <li>五档使路飞自由改变周围环境的物理状态，战斗方式更加夸张。</li>
+                        <li>尼卡形态与乔伊波伊的古代王国传说联动，是主线剧情的重要伏笔。</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span class="faq-icon">🐉</span>
+                    3. 《龙珠》中赛亚人为什么被称为战斗民族？
+                    <span class="chevron">▼</span>
+                </button>
+                <div class="faq-answer">
+                    <ul>
+                        <li>赛亚人来自贝吉塔行星，好战嗜斗，天生拥有强大的战斗欲望。</li>
+                        <li>赛亚人的尾巴能看到满月变身巨猿，战斗力提升数倍。</li>
+                        <li>濒死复活后战斗力会大幅提升，这是赛亚人的独特体质。</li>
+                        <li>贝吉塔行星毁灭后，仅存的赛亚人散落宇宙，以战斗佣兵为生。</li>
+                        <li>悟空作为下级战士，却通过不断突破成为全宇宙最强，正是赛亚人潜力的极致体现。</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span class="faq-icon">☯️</span>
+                    4. 《一人之下》中\"异人\"究竟是什么样的存在？
+                    <span class="chevron">▼</span>
+                </button>
+                <div class="faq-answer">
+                    <ul>
+                        <li>异人是能感知和运用炁的特殊人类，与普通人的世界并行存在。</li>
+                        <li>异人界有不同的门派和势力，如天师府、哪都通、全性等。</li>
+                        <li>异人的能力与血脉、师承、修炼方法密切相关，各具特色。</li>
+                        <li>故事主角张楚岚本是普通大学生，因爷爷的遗训逐渐进入异人圈。</li>
+                        <li>作品融合道教文化、民间传说与现代都市，营造出独特的国风水墨画风。</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span class="faq-icon">🏜️</span>
+                    5. 《镖人》这部漫画的历史背景参考了哪个朝代？
+                    <span class="chevron">▼</span>
+                </button>
+                <div class="faq-answer">
+                    <ul>
+                        <li>《镖人》背景设定在隋朝末年，群雄并起、时局动荡的大时代。</li>
+                        <li>漫画中出现了隋炀帝杨广、骁果卫等真实历史人物和机构。</li>
+                        <li>大漠边关、丝路商旅等场景都融入了大量真实历史地理元素。</li>
+                        <li>作者许先哲为创作翻阅了大量隋唐史料，细节尽量考究。</li>
+                        <li>刀马、小七等虚构人物在历史洪流中挣扎，提供了小人物视角下的隋末画卷。</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span class="faq-icon">🌸</span>
+                    6. 《鬼灭之刃》中炭治郎的火之神神乐与日之呼吸是什么关系？
+                    <span class="chevron">▼</span>
+                </button>
+                <div class="faq-answer">
+                    <ul>
+                        <li>火之神神乐是灶门家族世代相传的呼吸法，实际是日之呼吸的另一种叫法。</li>
+                        <li>日之呼吸是呼吸法的原点，由继国缘壹创造，是太阳之力的体现。</li>
+                        <li>炭治郎的父亲炭十郎在\"火之神祭\"上跳出神乐舞，暗藏日之呼吸的奥秘。</li>
+                        <li>炭治郎通过耳饰和父亲留下的传承，逐步掌握了日呼的精髓。</li>
+                        <li>日之呼吸对无惨有特殊克制效果，是击败鬼舞辻无惨的关键力量。</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 评论留言 ==================== -->
+    <section class="section-comment" id="section-comment">
+        <div class="section-header">
+            <h2>读者评论</h2>
+            <p class="sub-title">来自漫画爱好者们的真实声音</p>
+            <div class="divider"></div>
+        </div>
+        <div class="comment-wrap">
+            <div class="comment-form-wrap">
+                <input type="text" placeholder="你的昵称" maxlength="12">
+                <textarea placeholder="写下你对本站剧集、功能的看法与建议..."></textarea>
+                <button class="btn-comment">↑ 发布留言</button>
+            </div>
+            <div class="comment-list-wrap">
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">追漫少年</span>
+                        <span class="comment-date">2026-05-15 14:30</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">热议</span></div>
+                    <div class="comment-content">海贼王1108话更新后我已经刷了三遍，路飞五档的作画真的炸裂，每一格都能当壁纸，太燃了！</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 328</span>
+                        <span>💬 12</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">漫画控小琪</span>
+                        <span class="comment-date">2026-05-15 12:08</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">好评</span></div>
+                    <div class="comment-content">亲嘴扔衣服视频大全的阅读体验真的很丝滑，翻页动画流畅，画质比我想象中清晰太多，会员值麻了！</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 156</span>
+                        <span>💬 3</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">二次元老宅</span>
+                        <span class="comment-date">2026-05-15 10:42</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">观点</span></div>
+                    <div class="comment-content">《镖人》动画化说实话有点担心，原作画风太过独特，动画团队能不能还原那个大漠气质是个大问号。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 89</span>
+                        <span>💬 6</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">漫海无涯</span>
+                        <span class="comment-date">2026-05-14 23:15</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">讨论</span></div>
+                    <div class="comment-content">最近把鬼灭之刃柱训练篇又看了一遍，炭治郎在训练中那种不服输的劲儿真的很感人，让我又有了追番的动力。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 203</span>
+                        <span>💬 18</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">纸片人爱好者</span>
+                        <span class="comment-date">2026-05-14 20:33</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">催更</span></div>
+                    <div class="comment-content">每日一问：《一人之下》第六季到底什么时候定档啊？异人大会的剧情感刚刚到高潮，等得人抓心挠肺！</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 445</span>
+                        <span>💬 32</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">碎漫时光</span>
+                        <span class="comment-date">2026-05-14 18:55</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">好评</span></div>
+                    <div class="comment-content">亲嘴扔衣服视频大全的翻译质量肉眼可见的用心，日漫的语气词和人名都处理得很自然，读起来没有尴尬感，点赞。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 112</span>
+                        <span>💬 5</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">热血漫迷</span>
+                        <span class="comment-date">2026-05-14 16:09</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">热门</span></div>
+                    <div class="comment-content">龙珠超新剧场版我看了三遍，悟饭最后那一发魔贯光杀炮真的是全场泪目，致敬比克的情怀也很到位。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 267</span>
+                        <span>💬 8</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">漫不经心</span>
+                        <span class="comment-date">2026-05-13 21:40</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">理性</span></div>
+                    <div class="comment-content">说实话亲嘴扔衣服视频大全的推荐算法还挺准的，给我推的几部冷门国漫都意外地好看，这波可以加分。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 76</span>
+                        <span>💬 2</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">隔壁老王看漫</span>
+                        <span class="comment-date">2026-05-13 19:22</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">轻松</span></div>
+                    <div class="comment-content">哈哈每次上班摸鱼就靠亲嘴扔衣服视频大全活了，网页版偷偷看很方便，希望老板永远发现不了。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 99</span>
+                        <span>💬 4</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">次元穿梭者</span>
+                        <span class="comment-date">2026-05-13 15:18</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">讨论</span></div>
+                    <div class="comment-content">谁能给我解释一下《进击的巨人》最后一集到底什么意思？艾伦是真的死了吗？还是说进入了另一个循环？</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 531</span>
+                        <span>💬 47</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">秒速五厘米</span>
+                        <span class="comment-date">2026-05-12 22:17</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">好评</span></div>
+                    <div class="comment-content">五星好评！手机端夜间模式做得太舒服了，关灯追漫不刺眼，这个细节真的很加分！</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 88</span>
+                        <span>💬 1</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">分镜爱好者</span>
+                        <span class="comment-date">2026-05-12 18:03</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">观点</span></div>
+                    <div class="comment-content">作为分镜控，要说亲嘴扔衣服视频大全的画质真的是我见过最清晰的了，网点纸的灰阶过渡都能呈现出来，强迫症福音。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 134</span>
+                        <span>💬 3</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">追更秃头侠</span>
+                        <span class="comment-date">2026-05-12 09:28</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">催更</span></div>
+                    <div class="comment-content">《咒术回战》最近怎么更新变慢了？是作者身体还在恢复吗？支持老师的健康第一但是真的好想追下去。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 189</span>
+                        <span>💬 6</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">漫研社社长</span>
+                        <span class="comment-date">2026-05-11 21:44</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">讨论</span></div>
+                    <div class="comment-content">大家觉得《大闹天宫》放到今天还能打吗？我觉得无论是美术还是配乐都能吊打一半现在的国产动画电影。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 302</span>
+                        <span>💬 25</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">路飞的老婆</span>
+                        <span class="comment-date">2026-05-11 17:58</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">热门</span></div>
+                    <div class="comment-content">啊啊啊路飞五档真的太帅了！太阳神尼卡的觉醒形态完全超出预期，尾田老师永远的神！</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 562</span>
+                        <span>💬 15</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">鸣人的粉丝</span>
+                        <span class="comment-date">2026-05-10 22:31</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">好评</span></div>
+                    <div class="comment-content">虽然火影完结这么多年了，但每次来亲嘴扔衣服视频大全翻到经典章节都还是会感慨万千。青春真的回不去了。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 245</span>
+                        <span>💬 9</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">炭治郎的刀</span>
+                        <span class="comment-date">2026-05-10 14:20</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">观点</span></div>
+                    <div class="comment-content">柱训练篇的节奏虽然比前两季慢，但人物情感铺垫很细腻，炭治郎和义勇那段对话真的看哭了。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 176</span>
+                        <span>💬 7</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">五条悟的墨镜</span>
+                        <span class="date">2026-05-09 19:33</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">讨论</span></div>
+                    <div class="comment-content">咒术回战里五条悟的过去篇写得真的太好了，他一个人扛起了整个故事的情感厚度，老师的叙事功力越来越强。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 211</span>
+                        <span>💬 4</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">小明同学看漫</span>
+                        <span class="comment-date">2026-05-09 12:45</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">理性</span></div>
+                    <div class="comment-content">亲嘴扔衣服视频大全的vip性价比还可以，比起买纸质书还是便宜多了，而且很多冷门作品也能补到票。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 98</span>
+                        <span>💬 2</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">黑夜漫行者</span>
+                        <span class="comment-date">2026-05-08 23:38</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">轻松</span></div>
+                    <div class="comment-content">深夜两点，手握手机，把《一人之下》最新话看完，舒服了。这部国漫真的太顶了，直接封神。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 167</span>
+                        <span>💬 3</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">漫游天下</span>
+                        <span class="comment-date">2026-05-08 08:20</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">催更</span></div>
+                    <div class="comment-content">什么时候上线《镖人》的动画啊？预告片我都刷了三遍了，许先哲老师的原画实在太震撼。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 389</span>
+                        <span>💬 10</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">纸片世界</span>
+                        <span class="comment-date">2026-05-07 21:19</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">好评</span></div>
+                    <div class="comment-content">书评区的讨论氛围真的很好，大家都很理性地在探讨剧情，不剧透不拉踩，是少数我愿意开麦的社区。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 143</span>
+                        <span>💬 5</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">次元补给站</span>
+                        <span class="comment-date">2026-05-07 16:42</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">观点</span></div>
+                    <div class="comment-content">讲真亲嘴扔衣服视频大全的编辑推荐质量很高，不像有些平台全是水分推荐位，这里推的冷门宝藏是真的好看。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 88</span>
+                        <span>💬 1</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">看漫强迫症</span>
+                        <span class="comment-date">2026-05-06 22:08</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">讨论</span></div>
+                    <div class="comment-content">有没有人跟我一样收集癖的？在亲嘴扔衣服视频大全把《龙珠》所有篇章都加入书架了，看着进度条一个个涨满就很舒服。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 124</span>
+                        <span>💬 6</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">漫不经心的小明</span>
+                        <span class="comment-date">2026-05-06 14:55</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">催更</span></div>
+                    <div class="comment-content">《海贼王》漫画接下来的最终章简直了！每个情报出来都透着一股大结局的味道，舍不得但又超想看！</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 298</span>
+                        <span>💬 11</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">二次元观察员</span>
+                        <span class="comment-date">2026-05-05 20:11</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">理性</span></div>
+                    <div class="comment-content">最近国漫的作画真的卷到飞起，亲嘴扔衣服视频大全能在第一集就让人感受到经费在燃烧的爽快感，值了。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 76</span>
+                        <span>💬 2</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">追番小能手</span>
+                        <span class="comment-date">2026-05-05 11:36</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">热门</span></div>
+                    <div class="comment-content">这季度新番里我心中最佳是《咒术回战》！！！音乐和演出的配合太顶了，亲嘴扔衣服视频大全弹幕氛围也很上头。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 356</span>
+                        <span>💬 14</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">漫海拾贝</span>
+                        <span class="comment-date">2026-05-04 18:22</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">好评</span></div>
+                    <div class="comment-content">用了亲嘴扔衣服视频大全大半年，最大的感受就是稳定。不管几点打开，哪怕高峰时段页面加载也几乎不卡。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 67</span>
+                        <span>💬 1</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">番剧观察菌</span>
+                        <span class="comment-date">2026-05-04 09:50</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">讨论</span></div>
+                    <div class="comment-content">大家有没有觉得今年国漫的整体制作水准又上了一个台阶？《镖人》光看概念预告就已经有电影质感了。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 178</span>
+                        <span>💬 8</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">老宅看漫</span>
+                        <span class="comment-date">2026-05-03 22:40</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">观点</span></div>
+                    <div class="comment-content">有些老漫画的分镜放到现在依然是艺术品级别，亲嘴扔衣服视频大全的高清扫描让我能看到当年纸质印刷都看不清的细节。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 145</span>
+                        <span>💬 4</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">二次元小九</span>
+                        <span class="comment-date">2026-05-03 16:07</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">好评</span></div>
+                    <div class="comment-content">亲嘴扔衣服视频大全的缓存功能太实用了！地铁里没信号也能爽看，50G离线包已经准备好了，完美。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 92</span>
+                        <span>💬 3</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">漫游星人</span>
+                        <span class="comment-date">2026-05-02 20:30</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">讨论</span></div>
+                    <div class="comment-content">安利一部亲嘴扔衣服视频大全上发现的冷门神作《银河骑士传》，设定太前卫了，真的看完后劲好大。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 210</span>
+                        <span>💬 6</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">漫展常驻民</span>
+                        <span class="comment-date">2026-05-02 11:12</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">热搜</span></div>
+                    <div class="comment-content">想想这周末又要去漫展啦！这年头看漫画用涩涩，逛漫展买谷子，已经是完美的二次元闭环了。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 139</span>
+                        <span>💬 2</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">漫画老白</span>
+                        <span class="comment-date">2026-05-01 15:48</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">好评</span></div>
+                    <div class="comment-content">在亲嘴扔衣服视频大全上把小时候看过的《龙珠》从头又刷了一遍，经典的魅力是真的扛得住时间考验。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 234</span>
+                        <span>💬 5</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">次元漫报</span>
+                        <span class="comment-date">2026-05-01 09:30</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">热门</span></div>
+                    <div class="comment-content">听说亲嘴扔衣服视频大全要上线音频漫剧了？期待一下！边听边看体验肯定很不一样。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 88</span>
+                        <span>💬 3</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">纸上谈兵</span>
+                        <span class="comment-date">2026-04-30 18:40</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">讨论</span></div>
+                    <div class="comment-content">为《海贼王》最终章预热，重新翻看前面所有篇章，感觉细节太多了，亲嘴扔衣服视频大全的分章阅读功能很好用。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 167</span>
+                        <span>💬 2</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">摸鱼看漫中</span>
+                        <span class="comment-date">2026-04-30 14:25</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">轻松</span></div>
+                    <div class="comment-content">老板：你盯着屏幕傻笑什么呢？我：在想项目方案……其实在看《一人之下》最新话，抱歉了老板。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 311</span>
+                        <span>💬 9</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">漫画收藏家</span>
+                        <span class="comment-date">2026-04-29 21:36</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">好评</span></div>
+                    <div class="comment-content">亲嘴扔衣服视频大全的META数据做得很全，作者、连载时间、背景设定一应俱全，逛这种平台才觉得靠谱。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 77</span>
+                        <span>💬 1</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">漫行者</span>
+                        <span class="comment-date">2026-04-29 16:45</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">观点</span></div>
+                    <div class="comment-content">国漫《镖人》确实是难得一见的精品，大漠浪客的题材加上许先哲老师的硬汉画风，动画化难度很大但期望值拉满。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 199</span>
+                        <span>💬 7</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">次元吃货</span>
+                        <span class="comment-date">2026-04-28 22:14</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">讨论</span></div>
+                    <div class="comment-content">看《鬼灭之刃》的时候真的会饿，感觉每一话都在吃各种美食，炭治郎的饭团和甘露寺的锅物都太馋人了！</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 102</span>
+                        <span>💬 3</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">动漫情报站</span>
+                        <span class="comment-date">2026-04-28 09:10</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">热搜</span></div>
+                    <div class="comment-content">名侦探柯南新剧场版百亿票房达成！亲嘴扔衣服视频大全的速度也是真的快，上线才两天就出高清版了。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 276</span>
+                        <span>💬 8</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">追漫小灵</span>
+                        <span class="comment-date">2026-04-27 19:52</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">好评</span></div>
+                    <div class="comment-content">亲嘴扔衣服视频大全的推送通知很人性化，不会像某些APP一天轰炸好几条。真的有追更的漫画才会提醒我，这点很贴心。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 64</span>
+                        <span>💬 1</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">二次元夜猫</span>
+                        <span class="comment-date">2026-04-27 00:36</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">讨论</span></div>
+                    <div class="comment-content">深夜加班回来打开亲嘴扔衣服视频大全，看到《海贼王》和《一人之下》都更新了，感觉一整天的疲惫都值了。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 157</span>
+                        <span>💬 2</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">漫界求是</span>
+                        <span class="comment-date">2026-04-26 17:44</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">理性</span></div>
+                    <div class="comment-content">部分新番的动画质量和漫画原作还是有差距的，但我喜欢在亲嘴扔衣服视频大全上看完原作再去看动画，这样才能更好地看懂细节。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 53</span>
+                        <span>💬 1</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">全职漫迷</span>
+                        <span class="comment-date">2026-04-26 10:20</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">热烈</span></div>
+                    <div class="comment-content">这个月的漫荒被亲嘴扔衣服视频大全彻底治愈了！新入坑的《电锯人》也太上头了，一口气看到凌晨四点根本停不下来。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 432</span>
+                        <span>💬 20</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">动漫周边社</span>
+                        <span class="comment-date">2026-04-25 21:15</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">热搜</span></div>
+                    <div class="comment-content">最近二次元线下活动明显变多了，据说亲嘴扔衣服视频大全也要举办线下粉丝见面会了？定档记得提前通知！</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 189</span>
+                        <span>💬 5</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">补漫狂魔</span>
+                        <span class="comment-date">2026-04-25 08:50</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">催更</span></div>
+                    <div class="comment-content">希望亲嘴扔衣服视频大全多上一些早期经典国漫，比如《黑猫警长》《葫芦兄弟》的高清修复版，真的很想重温童年。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 145</span>
+                        <span>💬 4</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">漫谈者</span>
+                        <span class="comment-date">2026-04-24 19:30</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">观点</span></div>
+                    <div class="comment-content">《进击的巨人》最终季虽然争议很大，但我觉得这个结局反而让故事更完整了。自由与绝望的主题贯穿始终。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 287</span>
+                        <span>💬 18</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">夜读漫记</span>
+                        <span class="comment-date">2026-04-24 12:08</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">好评</span></div>
+                    <div class="comment-content">作为一个老二次元，亲嘴扔衣服视频大全的Tag分类真的深得我心，每个子分类都标得很准确，找漫画效率太高了。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 66</span>
+                        <span>💬 1</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">次元小分队</span>
+                        <span class="comment-date">2026-04-23 20:42</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">讨论</span></div>
+                    <div class="comment-content">有人看过《龙珠超》新剧场版吗？聊一下孙悟饭突然变强的逻辑合不合理！我个人觉得还挺惊艳！</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 234</span>
+                        <span>💬 12</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">漫画品鉴师</span>
+                        <span class="comment-date">2026-04-23 14:15</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">理性</span></div>
+                    <div class="comment-content">亲嘴扔衣服视频大全的评分体系比某些平台靠谱多了，用户刷分的空间小，高分作品的确实至名归。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 75</span>
+                        <span>💬 2</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">漫海追梦人</span>
+                        <span class="comment-date">2026-04-22 22:05</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">好评</span></div>
+                    <div class="comment-content">作为一个在海外留学的国漫粉，亲嘴扔衣服视频大全的海外访问速度也很快，让我在异国他乡也能同步追国漫，真的很感动。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 312</span>
+                        <span>💬 5</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">摸鱼漫咖</span>
+                        <span class="comment-date">2026-04-22 09:28</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">轻松</span></div>
+                    <div class="comment-content">手机端亲嘴扔衣服视频大全的深色模式太适合办公室摸鱼了，一打开别人都以为我在回消息，安全感拉满！</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 205</span>
+                        <span>💬 3</span>
+                    </div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-header">
+                        <span class="comment-avatar">漫</span>
+                        <span class="comment-nickname">番局探长</span>
+                        <span class="comment-date">2026-04-21 19:55</span>
+                    </div>
+                    <div class="comment-tag-wrap"><span class="comment-tag">热点</span></div>
+                    <div class="comment-content">最近又有一批经典老番要重制了，你们最期待哪一部？让我在亲嘴扔衣服视频大全评论区蹲个同好。</div>
+                    <div class="comment-footer">
+                        <button class="reply-btn">回复</button>
+                        <span class="likes">👍 178</span>
+                        <span>💬 9</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="comment-more">向下滑动查看更多留言 <span class="down-arrow">↓</span></div>
+    </section>
+    <!-- ==================== 页脚版权 ==================== -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>© 2026 亲嘴扔衣服视频大全 · 本平台仅提供漫画信息展示与在线阅读服务</p>
+            <p>免责声明：本站所展示内容均来源于网络，如有版权问题请联系我们删除。</p>
+        </div>
+    </footer>
+    <!-- 滚动进度条交互 -->
+    <script>
+        const progressBar = document.getElementById('scrollProgress');
+        window.addEventListener('scroll', () => {
+            const total = document.documentElement.scrollHeight - window.innerHeight;
+            if (total > 0) {
+                const pct = (window.scrollY / total) * 100;
+                progressBar.style.width = pct + '%';
+            }
+        });
+        // FAQ 手风琴互斥
+        document.querySelectorAll('.faq-item').forEach(function(item) {
+            item.querySelector('.faq-question').addEventListener('click', function() {
+                const parent = item.closest('.faq-list');
+                parent.querySelectorAll('.faq-item').forEach(function(other) {
+                    if (other !== item) {
+                        other.classList.remove('active');
+                    }
+                });
+                const isActive = item.classList.contains('active');
+                if (isActive) {
+                    item.classList.remove('active');
+                } else {
+                    item.classList.add('active');
+                }
+            });
+        });
+    </script>
+    <!-- 结构化数据 SEO -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [{
+                "@type": "Question",
+                "name": "《大闹天宫》动画中孙悟空的设定有何特殊之处？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "1961年上海美术电影制片厂出品，是中国动画史上里程碑式作品。孙悟空形象由张光宇设计，融合京剧脸谱与简练线条美学。片金箍棒变化无穷，呼应了中国传统法器文化的想象力。孙悟空角色弧光展现反抗权威的精神。该片在国际上斩获多项大奖。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "《海贼王》路飞的橡胶果实觉醒有什么隐藏设定？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "恶魔果实觉醒后能力者能影响周围事物，路飞五档将身体变为尼卡形态。尼卡形态被称为太阳神，是传说中的解放战士。觉醒后路飞的心跳声变成解放之鼓。五档使路飞自由改变周围环境的物理状态。尼卡形态与乔伊波伊的古代王国传说联动。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "《龙珠》中赛亚人为什么被称为战斗民族？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "赛亚人来自贝吉塔行星，好战嗜斗，天生拥有强大的战斗欲望。赛亚人的尾巴能看到满月变身巨猿，战力提升数倍。濒死复活后战斗力会大幅提升。贝吉塔行星毁灭后仅存的赛亚人以战斗佣兵为生。悟空作为下级战士通过不断突破成为全宇宙最强。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "《一人之下》中\"异人\"究竟是什么样的存在？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "异人是能感知和运用炁的特殊人类。异人界有不同的门派和势力。异人的能力与血脉、师承、修炼方法密切相关。张楚岚因爷爷的遗训进入异人圈。作品融合道教文化与现代都市，有独特国风水墨画风。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "《镖人》这部漫画的历史背景参考了哪个朝代？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "《镖人》背景设定在隋朝末年。漫画中出现了隋炀帝杨广、骁果卫等真实历史人物和机构。大漠边关等场景融入了真实历史地理元素。作者许先哲翻阅了大量隋唐史料。刀马等虚构人物以小人物的视角呈现隋末乱世。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "《鬼灭之刃》中炭治郎的火之神神乐与日之呼吸是什么关系？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "火之神神乐实际是日之呼吸的另一种叫法。日之呼吸由继国缘壹创造。炭治郎的父亲在火之神祭上跳出神乐舞暗藏日呼奥秘。炭治郎通过耳饰和父亲的传承掌握日呼精髓。日之呼吸对无惨有特殊克制效果。"
+                }
+            }]
+        }
+    </script>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "VideoObject",
+            "name": "亲嘴扔衣服视频大全精选热门漫画视频",
+            "description": "涵盖海贼王、鬼灭之刃、咒术回战、龙珠超等热门漫画的视频解析与名场面剪辑。",
+            "thumbnailUrl": "https://www.sesemanhua.com/images/video-default.jpg",
+            "uploadDate": "2026-05-15",
+            "publisher": {
+                "@type": "Organization",
+                "name": "亲嘴扔衣服视频大全"
+            }
+        }
+    </script>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "亲嘴扔衣服视频大全 - 漫画大全在线观看",
+            "description": "亲嘴扔衣服视频大全提供海量高清漫画在线观看，涵盖恋爱、热血、悬疑、玄幻等品类，每日更新热门连载。",
+            "image": "https://www.sesemanhua.com/images/article-hero.jpg",
+            "datePublished": "2026-05-15",
+            "author": {
+                "@type": "Organization",
+                "name": "亲嘴扔衣服视频大全"
+            }
+        }
+    </script>
+</body>
+</html>
